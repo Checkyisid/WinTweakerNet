@@ -1,0 +1,36 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>WinTweakerNet</RootNamespace>
+    <AssemblyName>WinTweakerNet</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>1.0.0</Version>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+    <Product>WinTweaker</Product>
+    <Description>Системный твикер и набор утилит для Windows 10/11</Description>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <DebugType>embedded</DebugType>
+    <NoWarn>$(NoWarn);WFO1000;WFO0003</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\app.ico" LogicalName="WinTweakerNet.app.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="WinTweakerNet.Tests\**" />
+    <EmbeddedResource Remove="WinTweakerNet.Tests\**" />
+    <None Remove="WinTweakerNet.Tests\**" />
+    <Content Remove="WinTweakerNet.Tests\**" />
+  </ItemGroup>
+
+</Project>
